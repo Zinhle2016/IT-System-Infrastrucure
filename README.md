@@ -42,3 +42,10 @@ Troubleshooting Note
 During setup, a Port 80 conflict occurred because Windows IIS was active. I resolved this by running the following command in an elevated Command Prompt:
 iisreset /stop
 This freed the port for Apache, allowing the service to start successfully.
+
+Conclusion
+This practical task successfully validated core IT infrastructure concepts:
+* **Service Orchestration**: Successfully starting and stopping system-level services to avoid resource contention.
+* **Web Architecture**: Understanding the relationship between the physical file system (htdocs) and the virtualized web address (localhost).
+* **Admin Privileges**: Utilizing elevated permissions to modify system states and resolve infrastructure blockers.
+
